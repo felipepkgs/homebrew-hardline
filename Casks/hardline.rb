@@ -7,6 +7,7 @@ cask "hardline" do
   desc "Lightweight BitTorrent client with a persistent queue"
   homepage "https://felipepkgs.github.io/hardline/"
 
+  depends_on arch: :arm64
   depends_on macos: :big_sur
 
   app "Hardline.app"
