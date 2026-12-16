@@ -1,6 +1,6 @@
 cask "hardline" do
-  version "0.1.0"
-  sha256 "e457779f67d38b8885ffc09f91a8ebb2369f8413cd70c8343a19ca33e774bd15"
+  version "0.1.1"
+  sha256 "55765f1f26817e0c3c212cfcdb2e6548280d2b4ba89e40ac465fb8ab5523d1ac"
 
   url "https://github.com/felipepkgs/hardline/releases/download/v#{version}/Hardline.app.zip"
   name "Hardline"
